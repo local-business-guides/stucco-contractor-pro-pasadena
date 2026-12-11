@@ -23,6 +23,9 @@
 - [Stucco Restoration Pasadena CA for Your Home](https://local-business-guides.github.io/stucco-contractor-pro-pasadena/stucco-restoration-pasadena-ca/): Stucco restoration Pasadena CA can help you plan repairs and finish updates at home. Call Stucco Contractor Pro in Pasadena for a free estimate.
 - [Stucco Crack Repair Pasadena CA for Your Home](https://local-business-guides.github.io/stucco-contractor-pro-pasadena/stucco-crack-repair-pasadena-ca/): Stucco crack repair Pasadena CA helps you plan a suitable repair for your home. Call Stucco Contractor Pro in Pasadena for a free estimate today.
 
+## Newsroom
+- [Pasadena Homeowners Can Use New Stucco Guide to Review Common Project Needs](https://local-business-guides.github.io/stucco-contractor-pro-pasadena/news/2026-12-11-pasadena-homeowners-can-use-new-stucco-guide-to/): Stucco Contractor Pro has published a guide for Pasadena homeowners, with an accompanying YouTube video about stucco work and services. (2026-12-11)
+
 ## Pages
 - [Stucco Contractor in Pasadena, California](https://local-business-guides.github.io/stucco-contractor-pro-pasadena/): Get help with stucco repair, installation, and finishing from a local Pasadena team. Call +1626-737-0053.
 - [About Stucco Contractor Pro](https://local-business-guides.github.io/stucco-contractor-pro-pasadena/about/): About Stucco Contractor Pro, Pasadena.
@@ -30,3 +33,4 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/stucco-contractor-pro-pasadena/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/stucco-contractor-pro-pasadena/news/rss.xml)
